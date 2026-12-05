@@ -47,18 +47,13 @@ I build and document hands-on Cisco networking labs using PNETLab, focusing on n
 - Network Automation
 
 ---
-
-## Connect With Me
-
-- **GitHub:** [Hasan669-hub](https://github.com/Hasan669-hub)
-- **LinkedIn:** [Hasan Karimi](https://www.linkedin.com/in/hasan-karimi-a97210266)
-
----
-
-*Learning, building, testing, and documenting real-world networking scenarios.*
-
 ## Connect With Me
 
 - **Email:** [abbaskarimi669@gmail.com](mailto:abbaskarimi669@gmail.com)
 - **LinkedIn:** [Hasan Karimi](https://www.linkedin.com/in/hasan-karimi-a97210266)
 - **GitHub:** [Hasan669-hub](https://github.com/Hasan669-hub)
+
+
+---
+
+*Learning, building, testing, and documenting real-world networking scenarios.*
