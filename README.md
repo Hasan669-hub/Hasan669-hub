@@ -1,4 +1,8 @@
-
+<p align="center">
+  <img src="./assets/hasan-karimi-github-banner.png"
+       width="100%"
+       alt="Hasan Karimi - Network Engineer">
+</p>
 # **Hasan Karimi**
 ### Network Engineer | Enterprise Networking | Network Security
 
